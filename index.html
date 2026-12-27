@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOUTH | Men's Fashion</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="preloader"><span>Youth</span><small>LOADING THE DROP</small></div>
+<div id="progress"></div><div id="cursor"></div><div id="transition"></div>
+<div class="announce" id="announce">4 Branches across Cairo</div>
+
+<header>
+<nav>
+<a onclick="goPage('shop')">Shop All</a>
+<div class="drop"><a onclick="go('collection')">Winter Collection</a>
+<div class="mega"><div><a>Knitwear & Undershirt</a></div>
+<div><a>Hoodies & Sweat Shirts</a><a>Hoodies</a><a>Shirts</a></div>
+<div><a>Jackets & Coats</a><a>Jeans</a><a>Classic Pants</a><a>Cargo Pants</a><a>Sweatpants</a><a>Winter Sets</a></div></div></div>
+<div class="drop"><a onclick="goPage('shop')">Footwear</a>
+<div class="mega small"><div><a>Shoes</a><a>Slippers</a></div></div></div>
+<a onclick="openSize()">Find My Size ✦</a>
+</nav>
+<div class="logo magnetic" onclick="goPage('home')">Youth</div>
+<div class="headIcons"><span>English⌄</span>
+<button onclick="searchModal.classList.add('open')">⌕</button>
+<button onclick="goPage('wishlist')">♡</button>
+<button onclick="openCart()">👜<span id="count">0</span></button></div>
+</header>
+
+<main id="homePage">
+<section class="hero" id="hero">
+<canvas id="particles"></canvas>
+<div class="heroImg"><img id="heroImg" src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=1600"></div>
+<div class="heroText"><div><p>YOUTH — CAIRO</p>
+<button class="black magnetic" onclick="goPage('shop')">SHOP NOW</button>
+<button class="outline magnetic" onclick="go('collection')">WINTER COLLECTION</button>
+</div></div><div class="scrollHint">SCROLL ↓</div>
+</section>
+
+<section class="strip4"><div>▦ 4 CAIRO BRANCHES</div><div>🚚 FREE DELIVERY OVER LE 6,000</div><div>↩ 14-DAY RETURNS</div><div>🔒 SECURE CHECKOUT</div></section>
+<section class="products4 reveal" id="featured"></section>
+
+<div class="marquee"><div><span>Free delivery over LE 6,000 ✦</span><span>4 Branches across Cairo ✦</span><span>14-Day Returns ✦</span><span>Free delivery over LE 6,000 ✦</span><span>4 Branches across Cairo ✦</span><span>14-Day Returns ✦</span></div></div>
+
+<section class="story" id="story"><div class="storySticky">
+<img id="storyImg" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1800">
+<div class="storyText"><p id="storySmall">01 / THE LOOK</p><h2 id="storyTitle">Youth<br>Look</h2></div>
+</div></section>
+
+<section class="collection reveal" id="collection"><h2>Youth Collection</h2><div class="catGrid" id="catGrid"></div></section>
+
+<section class="dropSection reveal"><p>LIMITED DROP</p><h2>DROP 01<br>ENDS SOON</h2>
+<div class="countdown"><div><b id="cd">02</b><span>DAYS</span></div><div><b id="ch">14</b><span>HOURS</span></div><div><b id="cm">32</b><span>MINUTES</span></div><div><b id="cs">10</b><span>SECONDS</span></div></div>
+<button class="whiteBtn magnetic" onclick="goPage('shop')">SHOP THE DROP</button></section>
+
+<section class="editorial reveal">
+<div class="editImg"><img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=1200"></div>
+<div class="editText"><p>THE YOUTH UNIFORM</p><h2>Built for<br>the street.<br><span>Made to be seen.</span></h2>
+<button class="black magnetic" onclick="goPage('shop')">EXPLORE COLLECTION</button></div>
+</section>
+
+<div class="bigMarquee"><div>YOUTH ✦ YOUTH ✦ YOUTH ✦ YOUTH ✦ YOUTH ✦ YOUTH ✦</div></div>
+
+<section class="lookbook reveal"><h2>LOOKBOOK</h2>
+<div class="lookScroll" id="lookScroll">
+<img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=800">
+<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800">
+<img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=800">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=800">
+<img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=800">
+</div><p>اسحب يمين وشمال ←</p></section>
+
+<section class="studio reveal">
+<p>YOUTH STUDIO ✦ 3D</p><h2>صمم التيشيرت<br>على ذوقك</h2>
+<div class="studioBox">
+<div class="shirtStage" id="shirtStage">
+<canvas id="shirtCanvas" width="700" height="700"></canvas>
+<span>↔ اسحب عشان تلف التيشيرت</span>
+</div>
+<div class="studioControls">
+<h3>Basic T-Shirt 1008</h3><p>LE 850.00</p>
+<span>اللون</span>
+<div class="colors">
+<button class="color active" data-color="#151515" data-name="Black" style="background:#151515"></button>
+<button class="color" data-color="#f2efe8" data-name="Off White" style="background:#f2efe8"></button>
+<button class="color" data-color="#b7a58a" data-name="Beige" style="background:#b7a58a"></button>
+<button class="color" data-color="#59614c" data-name="Olive" style="background:#59614c"></button>
+<button class="color" data-color="#26324d" data-name="Navy" style="background:#26324d"></button>
+</div>
+<span>المقاس</span>
+<div class="studioSizes" id="studioSizes">
+<button>M</button><button class="sel">L</button><button>XL</button><button>XXL</button>
+</div>
+<button class="whiteBtn full" onclick="addStudio()">ADD TO CART</button>
+</div></div>
+</section>
+
+<section class="sizeAI reveal"><p>YOUTH AI ✦</p><h2>مش عارف مقاسك؟</h2>
+<div><input id="height" type="number" placeholder="طولك بالسم">
+<input id="weight" type="number" placeholder="وزنك بالكيلو">
+<button onclick="findSize()">اعرف مقاسي</button></div>
+<h3 id="sizeResult"></h3></section>
+
+<section class="reviews reveal"><h2>What customers say</h2>
+<div class="reviewGrid">
+<div>★★★★★<p>Best fit I've found in Cairo.</p><b>OMAR HASSAN</b><span>MAADI</span></div>
+<div>★★★★★<p>أفضل خامة جربتها في مصر، المقاسات مظبوطة والتوصيل سريع.</p><b>كريم السيد</b><span>مصر الجديدة</span></div>
+<div>★★★★★<p>Clean cuts and fair prices.</p><b>YOUSSEF ADEL</b><span>NEW CAIRO</span></div>
+</div></section>
+
+<section class="insta reveal"><p>@YOUTH.EGYPT</p><h2>AS SEEN ON YOU</h2>
+<div><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=600">
+<img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=600">
+<img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?w=600">
+<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600"></div></section>
+</main>
+
+<main id="shopPage" class="hidden"><section class="allProducts"><h1>All Products</h1>
+<div class="filters"><span>Availability⌄ &nbsp; Price⌄</span><span id="itemsCount"></span></div>
+<div class="products6" id="grid"></div></section></main>
+
+<main id="wishlistPage" class="hidden"><section class="wishlist"><h1>Your Wishlist</h1>
+<p>Saved items live on this device — no account needed.</p>
+<div id="wishItems"><h2>Nothing saved yet</h2><button class="black" onclick="goPage('shop')">START SHOPPING</button></div>
+</section></main>
+
+<footer id="footer">
+<div class="footGrid">
+<div><h3>YOUTH</h3><p>Egyptian menswear. Clean cuts, honest fabric.</p>
+<div class="join"><input placeholder="Your email"><button>JOIN</button></div></div>
+<div><span>SHOP</span><a onclick="goPage('shop')">Shop All</a><a>Winter Collection</a><a>Footwear</a></div>
+<div><span>SUPPORT</span><a>Returns & exchanges</a><a>FAQ</a></div><div></div>
+</div>
+<div class="branches"><span>OUR BRANCHES</span>
+<div><b>Maadi</b><p>Strip One Mall</p><a>OPEN IN MAPS →</a></div>
+<div><b>New Cairo</b><p>5th Settlement</p><a>OPEN IN MAPS →</a></div>
+<div><b>Heliopolis</b><p>120 El Sayed El Marghany</p><a>OPEN IN MAPS →</a></div>
+<div><b>El sheikh zayed</b><p>Leganda mall</p><a>OPEN IN MAPS →</a></div>
+</div><div class="copy">© 2026 Youth. All rights reserved.</div>
+</footer>
+
+<button class="aiBtn" onclick="goPage('shop')">✦ Shop Best Sellers</button>
+<button id="installBtn">📲 ثبت تطبيق YOUTH</button>
+<div id="toast">تمت الإضافة للسلة ✓</div>
+
+<div class="searchModal" id="searchModal"><div class="searchBox">
+<input id="search" placeholder="⌕ Search"><button onclick="searchModal.classList.remove('open')">×</button>
+<p>Products</p><div class="searchGrid" id="searchGrid"></div></div></div>
+
+<div class="searchModal" id="sizeModal"><div class="searchBox">
+<button onclick="sizeModal.classList.remove('open')">×</button><h2>Find My Size ✦</h2>
+<input id="height2" type="number" placeholder="طولك بالسم" style="margin:14px 0">
+<input id="weight2" type="number" placeholder="وزنك بالكيلو">
+<button class="black full" onclick="findSize2()">اعرف مقاسي</button>
+<h3 id="sizeResult2" style="text-align:center;margin-top:18px"></h3>
+</div></div>
+
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+<aside class="drawer" id="drawer"><button class="close" onclick="closeCart()">×</button>
+<h2>Your cart</h2><div id="items"></div><h3 id="total"></h3>
+<button class="black full" onclick="order()">CHECKOUT ON WHATSAPP</button></aside>
+
+<div class="modal" id="modal"><button class="close" onclick="modal.classList.remove('open')">×</button>
+<div id="modalBody"></div></div>
+<script src="script.js"></script>
+</body>
+</html>
